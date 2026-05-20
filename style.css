@@ -80,7 +80,7 @@ span {
 {
     background-color: #245D51;
     width: 1440px;
-height: 670px;
+height: 677px;
 
 }
 .banner
@@ -96,6 +96,7 @@ height: 670px;
     width: 85%;
     margin: auto;
     justify-content: space-between;
+    position: relative;
 }
 
 .st-btn
@@ -110,9 +111,13 @@ padding: 12px 25px 12px 25px;
 gap: 15px;
  display: flex;
  align-items: center;
+
 }
 .st-btn a
 {    text-decoration: none;
+     color: #FFFFFF;
+ font-size: 20px;
+ font-weight: 700;
 }
 
 
@@ -124,6 +129,7 @@ gap: 15px;
     display: flex;
     align-items: center;
     gap: 15px;
+    padding-top: 37px;
 }
 
 img-3
@@ -133,4 +139,75 @@ img-3
     display: flex;
     
     gap: 15px;
+}
+
+.pera1 p
+{
+    color: #FFFFFF;
+    opacity: 60%;
+    height: 105px;
+    width: 527px;
+    font-weight: 400;
+    line-height: 35px ;
+    font-size: 18px;
+}
+.pera1 h1
+{
+    color: #FFFFFF;
+    height: 270px;
+    width: 630px;
+    font-size: 54px;
+}
+
+.art1
+{
+    padding: 0px;
+    margin: 0px;
+    height: 231.25px;
+    width: 1040px;
+    display: flex;
+flex-direction: column;
+text-align: center;
+}
+
+.media
+{
+    padding-top: 100px;
+    padding-left: 200px;
+    padding-bottom: 353.75px;
+}
+
+.cart
+{
+    position: absolute;
+    opacity: 75%;
+    height:103px ;
+    width: 227px;
+    left: 730px;
+    border-radius: 12px;
+    top: 230px;
+    background-color: #FFFFFF;
+    background-
+
+}
+
+.in-cart
+{
+
+width: 195px;
+ height: 77px;
+ display   : flex;
+    
+}
+
+.in-cart small
+{
+    font-size: 10px;
+    font-weight: 400;
+}
+
+.in-cart h4{
+font-weight: 600;
+font-style : semiBold;
+font-size: 12px;
 }
