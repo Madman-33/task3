@@ -132,7 +132,7 @@ gap: 15px;
     padding-top: 37px;
 }
 
-img-3
+.img-3
 {
     height:30px ;
     width: 120px;
@@ -164,18 +164,34 @@ img-3
     padding: 0px;
     margin: 0px;
     height: 231.25px;
-    width: 1040px;
+    
     display: flex;
 flex-direction: column;
 text-align: center;
+justify-content: center;
+align-items: center;
+    width: 1440px;
+}
+
+.art1 p
+{
+    padding-top: 10px;
+}
+
+.img11
+{
+    margin-top: 50px;
 }
 
 .media
 {
-    padding-top: 100px;
-    padding-left: 200px;
+        padding-top: 100px;
+  
     padding-bottom: 353.75px;
+    width: 1440px;
 }
+
+
 
 .cart
 {
@@ -187,7 +203,8 @@ text-align: center;
     border-radius: 12px;
     top: 230px;
     background-color: #FFFFFF;
-    background-
+    padding: 13px 16px 13px 16px;
+    
 
 }
 
@@ -197,6 +214,9 @@ text-align: center;
 width: 195px;
  height: 77px;
  display   : flex;
+ justify-content: center;
+ align-items: center;
+gap: 10px;
     
 }
 
@@ -204,10 +224,111 @@ width: 195px;
 {
     font-size: 10px;
     font-weight: 400;
+    
 }
 
 .in-cart h4{
 font-weight: 600;
 font-style : semiBold;
 font-size: 12px;
+}
+
+.text
+{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.join
+{
+    height: 31px;
+    border-radius:6px ;
+    width: 102px;
+  border: none;
+  margin-top: 5px;
+    background-color: #FF4F8E;
+}
+
+
+.join a
+{
+      color: #FFFFFF;
+      text-decoration: none;
+      
+}
+
+.disc
+{
+    width: 1280px;
+    height: 300px;
+    background-color: #F2E7DB;
+    margin-top: 185px;
+    margin-left: 80px;
+    display: flex;
+    position: relative;
+}
+
+.boy1
+{
+    position: absolute;
+    
+    left: 800px;
+    bottom: 40px;
+}
+
+.text2
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    padding-left: 60px;
+
+}
+
+.sub-1
+{
+    height: 60px;
+    width: 231px;
+    border-radius: 4px;
+    cursor: pointer;
+    border: none;
+    background-color: #245D51;
+    font-style: bold;
+    font-weight: 700;
+    font-size: 20px;
+    color: #FFFFFF;
+}
+
+.art2
+{
+    display: flex;
+    padding-top: 150px;
+    justify-content: center;
+    width: 1250px;
+    height: 522.67px;
+    gap: 530px;
+    padding-left: 100px;
+}
+
+
+.card1{
+    display: flex;
+}
+
+.art2r
+{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.art2l
+{
+    display: flex;
+    flex-direction: column;
+}
+.num 
+{
+    display: flex;
 }
